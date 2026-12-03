@@ -1,7 +1,16 @@
 data/UT_HAR/
+data/CSI_Bench/
 data/**/*.csv
 
 results/models/
+results/metrics/rf_extended_breathing_ablation.json
+results/metrics/rf_extended_breathing_learning_curve.json
+results/metrics/rf_extended_report_activity.txt
+results/metrics/rf_extended_report_breathing.txt
+results/figures/rf_extended_breathing_ablation.png
+results/figures/rf_extended_breathing_learning_curve.png
+results/metrics/rf_X_test.json
+results/figures/rf_confusion_X_test.png
 
 __pycache__/
 *.pyc

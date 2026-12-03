@@ -1,0 +1,68 @@
+{
+  "model": "RF_extended",
+  "run_time": "2026-12-03 13:38:38",
+  "settings": {
+    "tasks": [
+      "activity",
+      "breathing"
+    ],
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "fft_bands": 4,
+    "time_segments": 5,
+    "compare_baseline": true,
+    "breathing_root": "data/CSI_Bench",
+    "breathing_train_samples": null,
+    "breathing_val_samples": 5000,
+    "breathing_test_samples": null,
+    "breathing_seed": 42,
+    "breathing_tune_threshold": true,
+    "breathing_drop_groups": [
+      "breathing_rhythm"
+    ],
+    "breathing_curve_sizes": [
+      5000,
+      15000,
+      30000,
+      null
+    ],
+    "metrics_dir": "results/metrics",
+    "figures_dir": "results/figures"
+  },
+  "task": "activity",
+  "dataset": "UT-HAR",
+  "n_features": 1450,
+  "results": {
+    "extended": {
+      "val": {
+        "samples": 496,
+        "accuracy": 0.9717741935483871,
+        "balanced_accuracy": 0.9717957231897305,
+        "macro_f1": 0.9687961714710028
+      },
+      "test": {
+        "samples": 500,
+        "accuracy": 0.958,
+        "balanced_accuracy": 0.9354753735036816,
+        "macro_f1": 0.9352995565554403
+      }
+    },
+    "base_rf": {
+      "val": {
+        "samples": 496,
+        "accuracy": 0.9737903225806451,
+        "balanced_accuracy": 0.9658138262987427,
+        "macro_f1": 0.964339882287656
+      },
+      "test": {
+        "samples": 500,
+        "accuracy": 0.948,
+        "balanced_accuracy": 0.9270436537083254,
+        "macro_f1": 0.9236590996753599
+      }
+    }
+  }
+}

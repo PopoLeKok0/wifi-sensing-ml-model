@@ -1,0 +1,98 @@
+{
+  "model": "RF_extended",
+  "run_time": "2026-12-03 14:07:03",
+  "settings": {
+    "tasks": [
+      "breathing"
+    ],
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "fft_bands": 4,
+    "time_segments": 5,
+    "compare_baseline": true,
+    "breathing_root": "data/CSI_Bench",
+    "breathing_train_samples": null,
+    "breathing_val_samples": 5000,
+    "breathing_test_samples": null,
+    "breathing_seed": 42,
+    "breathing_tune_threshold": true,
+    "breathing_drop_groups": [
+      "breathing_rhythm"
+    ],
+    "breathing_curve_sizes": [
+      5000,
+      15000,
+      30000,
+      null
+    ],
+    "metrics_dir": "results/metrics",
+    "figures_dir": "results/figures"
+  },
+  "task": "breathing",
+  "dataset": "CSI-Bench BreathingDetection",
+  "left_out_feature_groups": [
+    "breathing_rhythm"
+  ],
+  "n_features": 26,
+  "decision_threshold": {
+    "class": "empty",
+    "threshold": 0.56
+  },
+  "top_feature_importances": {
+    "cv_p25": 0.11341121136390105,
+    "cv_p50": 0.09406815545121613,
+    "cv_p75": 0.08169313608696885,
+    "pc1to3_var": 0.06443998515678219,
+    "cv_mean": 0.06129240874382153,
+    "pc1_var": 0.056290545900027474,
+    "cv_max": 0.05045322109655366,
+    "cv_std": 0.041402128943435104,
+    "high_ratio_std": 0.03496306945506113,
+    "mean_abs_diff_p50": 0.03441674888107049
+  },
+  "results": {
+    "extended": {
+      "val": {
+        "samples": 5000,
+        "accuracy": 0.945,
+        "balanced_accuracy": 0.8822435464524387,
+        "macro_f1": 0.9055673312139667
+      },
+      "test": {
+        "samples": 15000,
+        "accuracy": 0.9456,
+        "balanced_accuracy": 0.8797017839870256,
+        "macro_f1": 0.9066665235146678
+      },
+      "test_easy": {
+        "samples": 6689,
+        "accuracy": 0.9617282104948423,
+        "balanced_accuracy": 0.890453776367329,
+        "macro_f1": 0.9117856757226801
+      },
+      "test_medium": {
+        "samples": 4405,
+        "accuracy": 0.9545970488081725,
+        "balanced_accuracy": 0.9044957452186368,
+        "macro_f1": 0.9224161495584149
+      },
+      "test_hard": {
+        "samples": 3906,
+        "accuracy": 0.9078341013824884,
+        "balanced_accuracy": 0.8555654101995565,
+        "macro_f1": 0.8823465625677727
+      }
+    },
+    "majority_class": {
+      "test": {
+        "samples": 15000,
+        "accuracy": 0.8058666666666666,
+        "balanced_accuracy": 0.5,
+        "macro_f1": 0.44624926166568224
+      }
+    }
+  }
+}

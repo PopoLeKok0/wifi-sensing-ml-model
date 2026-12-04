@@ -144,6 +144,27 @@ def save_ablation_plot(rows, settings):
     save_figure(fig, settings, "breathing_ablation")
 
 
+def save_open_set_plot(rows, settings):
+    names = {"extended": "Extended RF", "base_rf": "Base RF"}
+    hidden = list(next(iter(rows.values())))
+    x = np.arange(len(hidden))
+    width = 0.8 / len(rows)
+    fig, axes = plt.subplots(1, 2, figsize=(12, 4.5), sharey=True)
+    for ax, metric, title in [(axes[0], "auroc", "AUROC (known vs unknown)"),
+                              (axes[1], "unknown_detected", "Unknown samples rejected")]:
+        for i, (feature_set, r) in enumerate(rows.items()):
+            ax.bar(x + (i - (len(rows) - 1) / 2) * width, [r[h][metric] for h in hidden], width,
+                   label=names.get(feature_set, feature_set))
+        ax.set_xticks(x, hidden, rotation=45, ha="right")
+        ax.set(title=title, ylim=(0, 1.2), xlabel="Hidden activity")
+        ax.grid(axis="y", alpha=0.3)
+        ax.legend(loc="upper left", ncol=2)
+    axes[0].set_ylabel("Score")
+    fig.suptitle("UT-HAR open-set recognition: one activity hidden from training")
+    fig.tight_layout()
+    save_figure(fig, settings, "open_set")
+
+
 def save_learning_curve_plot(rows, settings):
     sizes = [r["train_samples"] for r in rows.values()]
     fig, ax = plt.subplots(figsize=(6.5, 4))

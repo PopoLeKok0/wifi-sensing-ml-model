@@ -1,10 +1,9 @@
 {
   "model": "RF_extended",
-  "run_time": "2026-12-03 13:38:38",
+  "run_time": "2026-12-04 13:35:28",
   "settings": {
     "tasks": [
-      "activity",
-      "breathing"
+      "activity"
     ],
     "n_estimators": 300,
     "max_depth": null,
@@ -29,12 +28,166 @@
       30000,
       null
     ],
+    "open_set": true,
+    "open_set_accept_rate": 0.95,
     "metrics_dir": "results/metrics",
     "figures_dir": "results/figures"
   },
   "task": "activity",
   "dataset": "UT-HAR",
   "n_features": 1450,
+  "open_set": {
+    "setup": "one activity hidden from training at a time; threshold on the highest class probability set so that open_set_accept_rate of known val samples are accepted",
+    "accept_rate": 0.95,
+    "results": {
+      "extended": {
+        "lie down": {
+          "threshold": 0.5148333333333334,
+          "auroc": 0.912477307638598,
+          "unknown_detected": 0.6666666666666666,
+          "known_rejected": 0.06451612903225806,
+          "known_accuracy_closed": 0.9631336405529954,
+          "known_accuracy_open": 0.9285714285714286,
+          "open_macro_f1": 0.8577127543049343
+        },
+        "fall": {
+          "threshold": 0.5018333333333334,
+          "auroc": 0.9316483516483517,
+          "unknown_detected": 0.8666666666666667,
+          "known_rejected": 0.08571428571428572,
+          "known_accuracy_closed": 0.9560439560439561,
+          "known_accuracy_open": 0.9032967032967033,
+          "open_macro_f1": 0.8613824640796791
+        },
+        "pick up": {
+          "threshold": 0.5248333333333334,
+          "auroc": 0.8869264419648879,
+          "unknown_detected": 0.6530612244897959,
+          "known_rejected": 0.1048158640226629,
+          "known_accuracy_closed": 0.943342776203966,
+          "known_accuracy_open": 0.8810198300283286,
+          "open_macro_f1": 0.8438118525458026
+        },
+        "run": {
+          "threshold": 0.5043333333333334,
+          "auroc": 0.9122222222222222,
+          "unknown_detected": 0.56,
+          "known_rejected": 0.07333333333333333,
+          "known_accuracy_closed": 0.96,
+          "known_accuracy_open": 0.9133333333333333,
+          "open_macro_f1": 0.8262034929550293
+        },
+        "sit down": {
+          "threshold": 0.4633333333333333,
+          "auroc": 0.5898733073115419,
+          "unknown_detected": 0.30578512396694213,
+          "known_rejected": 0.09234828496042216,
+          "known_accuracy_closed": 0.9445910290237467,
+          "known_accuracy_open": 0.8918205804749341,
+          "open_macro_f1": 0.7818782357810374
+        },
+        "stand up": {
+          "threshold": 0.5550000000000002,
+          "auroc": 0.9274184782608696,
+          "unknown_detected": 0.825,
+          "known_rejected": 0.0782608695652174,
+          "known_accuracy_closed": 0.9826086956521739,
+          "known_accuracy_open": 0.9217391304347826,
+          "open_macro_f1": 0.8818007385169772
+        },
+        "walk": {
+          "threshold": 0.56,
+          "auroc": 0.9438407043125387,
+          "unknown_detected": 0.8064516129032258,
+          "known_rejected": 0.09594882729211088,
+          "known_accuracy_closed": 0.9680170575692963,
+          "known_accuracy_open": 0.9040511727078892,
+          "open_macro_f1": 0.858371539997977
+        },
+        "mean": {
+          "auroc": 0.8720581161941443,
+          "unknown_detected": 0.6690901849561853,
+          "known_rejected": 0.08499108484575577,
+          "known_accuracy_closed": 0.959676736435162,
+          "known_accuracy_open": 0.9062617398353428,
+          "open_macro_f1": 0.8444515825973482
+        }
+      },
+      "base_rf": {
+        "lie down": {
+          "threshold": 0.4748333333333334,
+          "auroc": 0.8939743052646278,
+          "unknown_detected": 0.5757575757575758,
+          "known_rejected": 0.052995391705069124,
+          "known_accuracy_closed": 0.9723502304147466,
+          "known_accuracy_open": 0.9308755760368663,
+          "open_macro_f1": 0.8412248292162928
+        },
+        "fall": {
+          "threshold": 0.47850000000000004,
+          "auroc": 0.9282539682539683,
+          "unknown_detected": 0.7555555555555555,
+          "known_rejected": 0.07692307692307693,
+          "known_accuracy_closed": 0.9472527472527472,
+          "known_accuracy_open": 0.9076923076923077,
+          "open_macro_f1": 0.8557443987635444
+        },
+        "pick up": {
+          "threshold": 0.47416666666666696,
+          "auroc": 0.8483262993582701,
+          "unknown_detected": 0.5170068027210885,
+          "known_rejected": 0.0821529745042493,
+          "known_accuracy_closed": 0.943342776203966,
+          "known_accuracy_open": 0.8980169971671388,
+          "open_macro_f1": 0.8313916028584817
+        },
+        "run": {
+          "threshold": 0.49533333333333346,
+          "auroc": 0.9105555555555556,
+          "unknown_detected": 0.42,
+          "known_rejected": 0.08,
+          "known_accuracy_closed": 0.9533333333333334,
+          "known_accuracy_open": 0.9066666666666666,
+          "open_macro_f1": 0.8018139235256312
+        },
+        "sit down": {
+          "threshold": 0.4323333333333334,
+          "auroc": 0.5574478292156393,
+          "unknown_detected": 0.3140495867768595,
+          "known_rejected": 0.08179419525065963,
+          "known_accuracy_closed": 0.9393139841688655,
+          "known_accuracy_open": 0.8918205804749341,
+          "open_macro_f1": 0.7854313027166997
+        },
+        "stand up": {
+          "threshold": 0.5133333333333333,
+          "auroc": 0.9260326086956521,
+          "unknown_detected": 0.75,
+          "known_rejected": 0.06521739130434782,
+          "known_accuracy_closed": 0.9804347826086957,
+          "known_accuracy_open": 0.9326086956521739,
+          "open_macro_f1": 0.8798308368452593
+        },
+        "walk": {
+          "threshold": 0.5441666666666667,
+          "auroc": 0.9448036316115277,
+          "unknown_detected": 0.8387096774193549,
+          "known_rejected": 0.08315565031982942,
+          "known_accuracy_closed": 0.9680170575692963,
+          "known_accuracy_open": 0.9168443496801706,
+          "open_macro_f1": 0.8748017130911915
+        },
+        "mean": {
+          "auroc": 0.8584848854221773,
+          "unknown_detected": 0.595868456890062,
+          "known_rejected": 0.0746055257153189,
+          "known_accuracy_closed": 0.9577207016502359,
+          "known_accuracy_open": 0.9120750247671798,
+          "open_macro_f1": 0.8386055152881571
+        }
+      }
+    }
+  },
   "results": {
     "extended": {
       "val": {

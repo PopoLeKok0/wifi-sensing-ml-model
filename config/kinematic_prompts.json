@@ -1,0 +1,57 @@
+{
+  "walk": [
+    "A person takes repeated alternating steps at a steady pace.",
+    "Continuous rhythmic bipedal locomotion across the room with periodic leg swings.",
+    "Steady forward walking producing periodic Doppler and amplitude fluctuations."
+  ],
+  "run": [
+    "A person travels on foot with rapid repeated strides.",
+    "Fast high-cadence running motion with rapid limb oscillations and strong signal variance.",
+    "Energetic sprinting or jogging across the wireless sensing area."
+  ],
+  "fall": [
+    "A person suddenly loses balance and drops rapidly toward the floor.",
+    "Abrupt downward collapse of the body ending in a motionless horizontal posture on the ground.",
+    "Sudden vertical descent and impact followed by low post-fall movement."
+  ],
+  "lie down": [
+    "A person lowers their whole body in a controlled motion until it is horizontal.",
+    "Gradual controlled transition from upright or sitting posture into a flat lying position.",
+    "Intentional slow descent onto a bed or floor to rest horizontally."
+  ],
+  "sit down": [
+    "A standing person lowers their hips and bends the knees to sit.",
+    "Controlled downward vertical hip transition into a seated posture on a chair.",
+    "Bending knees and lowering center of mass smoothly to sit down."
+  ],
+  "stand up": [
+    "A seated person straightens the legs and rises to an upright posture.",
+    "Upward vertical center-of-mass rise transitioning from sitting to standing.",
+    "Extending knees and hips to rise smoothly into a standing position."
+  ],
+  "bend": [
+    "A person leans the upper body forward at the waist.",
+    "Torso flexion downward at the waist while feet remain stationary in place.",
+    "Forward bending of the upper body followed by returning upright."
+  ],
+  "pick up": [
+    "A person reaches downward to lift an object.",
+    "Crouching or bending down to grasp an item from the floor and lifting it upward.",
+    "Downward reach and upward retrieval motion while standing in place."
+  ],
+  "box": [
+    "A person throws repeated punches forward with the arms while standing in place.",
+    "Rapid alternating upper-limb jabbing and punching motions in a boxing stance.",
+    "Fast localized arm strikes with minimal whole-body displacement."
+  ],
+  "circle": [
+    "A person walks continuously along a circular path around the room.",
+    "Smooth curved locomotion tracing a closed loop trajectory in the sensing zone.",
+    "Continuous turning and walking in a circle with changing orientation to the antennas."
+  ],
+  "clean": [
+    "A person sweeps or wipes a surface with repetitive back-and-forth arm motions.",
+    "Repetitive rhythmic upper-body and arm sweeping movements while cleaning.",
+    "Periodic lateral arm motions combined with small posture adjustments during cleaning."
+  ]
+}

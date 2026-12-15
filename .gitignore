@@ -1,6 +1,12 @@
 data/UT_HAR/
 data/CSI_Bench/
+data/CSI-HAR/
+data/NTU-Fi_HAR/
 data/**/*.csv
+!data/test_data.txt
+
+prepared/
+runs/
 
 results/models/
 results/metrics/rf_extended_breathing_ablation.json

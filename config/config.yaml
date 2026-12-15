@@ -1,11 +1,14 @@
 program:
-  name: "Model Execution Program"
+  name: "Wi-Fi CSI Sensing & Health Monitoring Execution Program"
   default_model: "1"
   default_test: "1"
 
 paths:
   data_directory: "data"
   model_directory: "models"
+  prepared_directory: "prepared"
+  checkpoints_directory: "checkpoints"
+  results_directory: "results"
 
 execution:
   interactive: true

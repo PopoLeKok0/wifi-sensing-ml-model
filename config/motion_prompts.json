@@ -1,0 +1,10 @@
+{
+  "walk": ["A person takes repeated alternating steps at a steady pace."],
+  "run": ["A person travels on foot with rapid repeated strides."],
+  "fall": ["A person suddenly loses balance and drops rapidly toward the floor."],
+  "lie down": ["A person lowers their whole body in a controlled motion until it is horizontal."],
+  "sit down": ["A standing person lowers their hips and bends the knees to sit."],
+  "stand up": ["A seated person straightens the legs and rises to an upright posture."],
+  "bend": ["A person leans the upper body forward at the waist."],
+  "pick up": ["A person reaches downward to lift an object."]
+}

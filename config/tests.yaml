@@ -1,20 +1,52 @@
 tests:
   "1":
     name: "Test 1"
-    description: "First test"
+    description: "First test (UT-HAR default)"
     data_file: data/UT_HAR/data/X_test.csv
 
   "2":
     name: "Test 2"
-    description: "Second test"
+    description: "Second test (UT-HAR default)"
     data_file: data/UT_HAR/data/X_test.csv
 
   "3":
     name: "Test 3"
-    description: "Third test"
+    description: "Third test (UT-HAR default)"
     data_file: data/UT_HAR/data/X_test.csv
 
   "4":
     name: "Test 4"
-    description: "Fourth test"
+    description: "Fourth test (UT-HAR default)"
     data_file: data/UT_HAR/data/X_test.csv
+
+  "5":
+    name: "TemporalNet UT-HAR Closed-Set"
+    description: "Closed-set 7-class HAR on UT-HAR using TemporalNet"
+    data_file: data/UT_HAR/data/X_test.csv
+    temporal_net:
+      task_name: "ut_har_closed"
+      arch: "temporal"
+      mode: "closed"
+      epochs: 10
+      batch: 32
+      lr: 0.001
+      seed: 17
+
+  "6":
+    name: "TemporalNet Union-11 Open-Vocab (GZSL)"
+    description: "Zero-shot & calibrated GZSL evaluation on 11-class merged CSI dataset"
+    data_file: prepared/union11/index.json
+    temporal_net:
+      task_name: "union11_open_vocab"
+      arch: "temporal"
+      mode: "text"
+      holdout: ["fall", "pick up", "box"]
+      text_model: "sentence-transformers/all-MiniLM-L6-v2"
+      prompts: "config/kinematic_prompts.json"
+      prompt_style: "kinematic"
+      loss: "siglip"
+      learn_temp: true
+      epochs: 25
+      batch: 16
+      lr: 0.001
+      seed: 17

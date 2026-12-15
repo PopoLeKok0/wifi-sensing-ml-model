@@ -12,9 +12,19 @@ models:
   "3":
     name: "RF"
     module: "RF"
-    description: "Random Forest"
+    description: "Random Forest (UT-HAR 14-feature per-channel baseline)"
 
   "4":
     name: "RF_extended"
     module: "RF_extended"
-    description: "Extended Random Forest"
+    description: "Extended Random Forest (UT-HAR activity, open-set, & CSI-Bench breathing)"
+
+  "5":
+    name: "TemporalNet"
+    module: "TemporalNet"
+    description: "Lightweight 13K-param TemporalNet with delta-CSI & multi-dilation Conv1d"
+
+  "6":
+    name: "TemporalNet_OpenVocab"
+    module: "TemporalNet"
+    description: "Zero-shot / GZSL text-aligned TemporalNet (MiniLM / OpenCLIP)"
